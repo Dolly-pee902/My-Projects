@@ -1,19 +1,10 @@
-# Retail Sales Data Analysis — UK Coffee Retail Dataset
+# My Projects
 
-## What this is
-Excel-based data cleaning and analysis project on a UK coffee retail dataset (5,000+ records).
+Data analytics portfolio. Excel-based projects so far.
 
-## Problem
-The raw dataset contained duplicates, missing values, typos, and formatting inconsistencies — unusable for analysis in its original state.
+## Projects
 
-## What I did
-- Cleaned and transformed the dataset: removed duplicates, handled blank/missing cells, standardized formatting
-- Used SUMIF, SUMIFS, COUNTIF, COUNTIFS to analyze business performance
-- Structured the cleaned data into a formatted table
-- Built a dashboard to present key business insights
-
-## Tools
-Excel
-
-## Files
-- `UK_Coffee_Retail_Dataset_Portfolio_Project.xlsm` — cleaned dataset with dashboard
+| Project | What it shows |
+|---|---|
+| [UK Coffee Retail Analysis](UK_Coffee%20Retail%20Dataset%20Portfolio/) | Data cleaning, KPI calculations and a dashboard on a 5,000+ record dataset |
+| [Accessory Store Records Practice](Accessory%20store%20Records%20Practice/) | Lookups, pivot tables and charts on a synthetic practice dataset |
